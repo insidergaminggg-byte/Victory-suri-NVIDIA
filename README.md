@@ -31,11 +31,29 @@ This build is **not written from scratch**. It is the play13 build
 
 The source was exported from commit `59cc8d7d` without its history.
 
+## My PC
+
+This is the machine the fork is played on:
+
+| Part | |
+|---|---|
+| CPU | Intel Core i7-12700KF |
+| RAM | 32 GB DDR5 |
+| GPU | NVIDIA GeForce RTX 5080 |
+| Ray tracing | **on**: the title's own ray-traced indirect light (`-RayTracing`, which sets `VICTORY_BVH_BUILDER=1`) |
+
+How it is started on this PC:
+
+```powershell
+scripts\play.ps1 -Exe "<your copy>\<the title's executable>" -RayTracing
+```
+
 ## Status
 
-**Playable, but not smooth yet.** Measured on one PC: i9-12900F, RTX 3080
-10 GB, 32 GB RAM, Windows 11, 1920x1080, Series S profile, same open-world
-route.
+**Playable, but not smooth yet.** The figures below were measured on the PC
+the switch set was tuned on (i9-12900F, RTX 3080 10 GB, 32 GB RAM, Windows 11,
+1920x1080, Series S profile, ray tracing off, same open-world route), not on
+the RTX 5080 above.
 
 | | play12, default switches | **play13, tuned switches** |
 |---|---|---|
@@ -50,8 +68,9 @@ is in [WRITEUP.md](WRITEUP.md).
 ## Requirements
 
 - Windows 10 or 11, x64, a CPU with AVX2.
-- A Direct3D 12 GPU with shader model 6.6 and mesh shaders. This fork is tuned
-  and measured on an NVIDIA RTX 3080.
+- A Direct3D 12 GPU with shader model 6.6 and mesh shaders. This fork is
+  played on an RTX 5080 with ray tracing on (see [My PC](#my-pc)); its memory
+  tuning was measured on an RTX 3080 10 GB.
 - Rust through [rustup](https://rustup.rs) (`winget install --id Rustlang.Rustup -e`).
   The first `cargo` command fetches the toolchain pinned in
   [rust-toolchain.toml](rust-toolchain.toml).

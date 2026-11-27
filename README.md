@@ -41,6 +41,7 @@ This is the machine the fork is played on:
 | RAM | 32 GB DDR5 |
 | GPU | NVIDIA GeForce RTX 5080 |
 | Ray tracing | **on**: the title's own ray-traced indirect light (`-RayTracing`, which sets `VICTORY_BVH_BUILDER=1`) |
+| Frame rate | **up to 25 fps**, with ray tracing on |
 
 How it is started on this PC:
 
@@ -50,7 +51,8 @@ scripts\play.ps1 -Exe "<your copy>\<the title's executable>" -RayTracing
 
 ## Status
 
-**Playable, but not smooth yet.** The figures below were measured on the PC
+**Playable, but not smooth yet.** On the RTX 5080 above, with ray tracing on,
+it has reached 25 fps. The figures below were measured on the PC
 the switch set was tuned on (i9-12900F, RTX 3080 10 GB, 32 GB RAM, Windows 11,
 1920x1080, Series S profile, ray tracing off, same open-world route), not on
 the RTX 5080 above.
